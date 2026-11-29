@@ -2,7 +2,7 @@ FROM node:22.5.1-alpine3.20@sha256:9fcc1a6da2b9eee38638df75c5f826e06e9c79f6a0f97
 WORKDIR /app
 RUN apk add --no-cache gzip
 
-FROM php:8.3.21-fpm-alpine@sha256:d2170b0f8da574062b289566a05f25ab57173315a356c9f7519b5e444ae96dac AS php
+FROM php:8.3.37-fpm-alpine@sha256:1180fcd9c96923142c08b3bb6b7fac865dbf3c802fc9f42982e5323aedee97a8 AS php
 ENV COMPOSER_ALLOW_SUPERUSER 1
 ENV APP_ENV prod
 ENV APP_DEBUG 0
